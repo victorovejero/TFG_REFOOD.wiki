@@ -69,4 +69,4 @@ _Pantalla de selección de donante con búsqueda del término 1_
 ![Entradas hora](https://user-images.githubusercontent.com/79017894/174120987-e27762f8-9691-4383-86d4-43e12d3b5457.png)
 _Pantalla registro de fecha y hora de recogida_
 
-3. **Pantalla del alimento:** En esta pantalla se registra la descripción del alimento tal y como figura en 
+3. **Pantalla del alimento:** En esta pantalla se registra la descripción del alimento tal y como figura en la etiqueta así como se selecciona la tipología del producto (comida preparada, 
