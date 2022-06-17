@@ -42,4 +42,4 @@ _Crear listado de posibles restricciones por categorías_
 _Alérgenos, culturales, otros (alimentos blandos - falta de dientes, bajo en sal, ...)_
 
 ### Diagrama de BBDD
-_Crear el diagrama de BBDD de tablas estructuradas (donantes, beneficiarias, voluntarias, alimentos de entrada, alimentos salida, núcleos, ...)_
+_Crear el diagrama de BBDD de tablas estructuradas (donantes, beneficiarias, voluntarias, alimentos de entrada, alimentos salida, núcleos, rutas, tuppers, stock en donante, stock en benefciaria, ...)_
