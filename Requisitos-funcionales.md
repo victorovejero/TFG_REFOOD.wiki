@@ -36,6 +36,7 @@ Se propone la introducción de una etiqueta estandarizada que proporcionaremos e
   * Frutos secos
 
 ![Etiqueta donantes](https://user-images.githubusercontent.com/79017894/174248667-4795e23a-70f5-4907-af09-14a150d8565d.png)
+
 _Etiqueta entrada de alimentos_
 
 Por tanto, al llegar los voluntarios al establecimiento los donantes tendrán listos y etiquetados los distintos tuppers de la donación con el nombre del alimento y las categorías que este contiene y que solo los productores conocen con certeza. Los voluntarios recogerán en la etiqueta la hora a la que se están llevando el tupper y entregarán los tuppers vacíos del día siguiente, al tiempo que consultan al donante si cuenta con etiquetas suficientes. En caso de que el donante se hubiera quedado sin etiquetas los carritos de los voluntarios contarán siempre con etiquetas genéricas para poder rellenar en el momento.
