@@ -34,7 +34,10 @@ Se propone la introducción de una etiqueta estandarizada que proporcionaremos e
   * Pescado
   * Huevo
   * Frutos secos
- 
+
+![Etiqueta donantes](https://user-images.githubusercontent.com/79017894/174248667-4795e23a-70f5-4907-af09-14a150d8565d.png)
+_Etiqueta entrada de alimentos_
+
 Por tanto, al llegar los voluntarios al establecimiento los donantes tendrán listos y etiquetados los distintos tuppers de la donación con el nombre del alimento y las categorías que este contiene y que solo los productores conocen con certeza. Los voluntarios recogerán en la etiqueta la hora a la que se están llevando el tupper y entregarán los tuppers vacíos del día siguiente, al tiempo que consultan al donante si cuenta con etiquetas suficientes. En caso de que el donante se hubiera quedado sin etiquetas los carritos de los voluntarios contarán siempre con etiquetas genéricas para poder rellenar en el momento.
 
 Ventajas del nuevo sistema:
@@ -69,4 +72,6 @@ _Pantalla de selección de donante con búsqueda del término 1_
 ![Entradas hora](https://user-images.githubusercontent.com/79017894/174120987-e27762f8-9691-4383-86d4-43e12d3b5457.png)
 _Pantalla registro de fecha y hora de recogida_
 
-3. **Pantalla del alimento:** En esta pantalla se registra la descripción del alimento tal y como figura en la etiqueta así como se selecciona la tipología del producto (comida preparada, 
+3. **Pantalla del alimento:** En esta pantalla se registra la descripción del alimento tal y como figura en la etiqueta, la tipología del producto (comida preparada, pan, bollería y dulces, productos envasados, fruta y verdura) y los atributos o características del alimento que son los que aparecen señalados en la etiqueta. El cajetín para la descripción de alimentos tendrá idealmente un predictor de nombres a partir de otras descripciones de alimentos, introducidas con anterioridad.
+
+4. **Pantalla de cantidad:** En esta pantalla introducimos el peso real del tupper donado, que los voluntarios pesan en el local. También se debe indicar el tupper standard en el que viene almacenado el alimento para restar el peso del envase a la cantidad total, así cómo mantener control del stock.
