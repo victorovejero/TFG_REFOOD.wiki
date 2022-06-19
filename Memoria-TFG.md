@@ -57,5 +57,5 @@ _Crear el diagrama de BBDD de tablas estructuradas (donantes, beneficiarias, vol
 
 1er Modelo:
 
-[Diseño BDD.pdf](https://github.com/victorovejero/TFG_REFOOD/files/8935054/Diseno.BDD.pdf)
+![Diseño BDD-2](https://user-images.githubusercontent.com/58417233/174474287-3f1c4ffb-21f6-428c-b2ed-f1e2740fbc56.jpg)
 
