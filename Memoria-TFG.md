@@ -55,7 +55,5 @@ _Alérgenos, culturales, otros (alimentos blandos - falta de dientes, bajo en sa
 ### Diagrama de BBDD
 _Crear el diagrama de BBDD de tablas estructuradas (donantes, beneficiarias, voluntarias, alimentos de entrada, alimentos salida, núcleos, rutas, tuppers, stock en donante, stock en benefciaria, ...)_
 
-1er Modelo:
-
-![Diseño BDD-2](https://user-images.githubusercontent.com/58417233/174474287-3f1c4ffb-21f6-428c-b2ed-f1e2740fbc56.jpg)
+1er Modelo: [Diseño BDD.pdf](https://github.com/victorovejero/TFG_REFOOD/files/8935056/Diseno.BDD.pdf)
 
