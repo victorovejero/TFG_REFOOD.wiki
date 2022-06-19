@@ -5,7 +5,18 @@
 _Recopilar información sobre el problema del desperdicio de alimentos en España (materiales disponibles en Enraiza  Derechos e informe de la Universidad Pontificia de Comillas_
 
 ### Refood
-_Descripción del proyecto de Refood, historia, qué se hace, principios y funcionamiento, características de la organización_
+
+Refood es una organización centrada en solucionar 2 problemas mundiales, barrio por barrio, de una manera sostenible: el desperdicio alimentario y el hambre de los más desfavorecidos. Mediante su solución innovativa:
+
+1. Recoger al final del día la comida excedente de los agentes de la cadena alimentaria.
+
+2. Llevar de inmediato esta comida a los distintos núcleos de refood de la manera más sostenible posible.
+
+3. Crear diversos menús en base a las distintas necesidades de los beneficiarios y dar esta comida en su totalidad a los beneficiarios.
+
+Actualmente existe 1 centro en funcionamiento en España, Refood Tetuán, el cual está operativo 4 días en semana, recogiendo alrededor de 50 kg de comida al día y ayudando a unas 70 personas.
+
+
 
 ### Ley del desperdicio
 _Evaluación de la ley del desperdicio, objetivos que persigue, como se relaciona con la función de Refood y la trazabilidad de los alìmentos_
