@@ -23,8 +23,9 @@ Este proceso cuenta con los siguientes inconvenientes:
 Vistos todos estos inconvenientes se hace necesario el establecimiento de un criterio de cuantificación de entradas más eficaz y homogéneo que elimine muchos de los problemas anteriormente descritos.
 
 Se propone la introducción de una etiqueta estandarizada que proporcionaremos en cantidades abundantes a los donantes, con las que deberán identificar la comida que nos entregan. La etiqueta debe contar con la siguiente información:
-* Código de donante: A ser posible las etiquetas sen entregarían a los donantes con este código ya marcado.
-* Fecha y hora de recogida: Fecha y hora a la que se está recogiendo el alimento, a rellenar por los voluntarios con la hora en que han recogido la comida
+
+* Código de donante: Para facilitar la flexibilidad en la impresión de las etiquetas, este código será designado por los propios donantes que deberán ser conocedores de su ID.
+* Fecha de elaboración del alimento: Donde se especifica la hora y el día en que se elaboró la comida.
 * Descripción del alimento: Un espacio donde incluir la descripción del alimento que contiene el tupper. A rellenar por el donante.
 * Categorías aplicables: Conjunto de categorías predefinidas que serán marcadas con una X en la etiqueta por el donante si el alimento que contiene el tupper etiquetado cumple con algunas de dichas categorías. Serían:
   * Gluten
@@ -34,21 +35,22 @@ Se propone la introducción de una etiqueta estandarizada que proporcionaremos e
   * Pescado
   * Huevo
   * Frutos secos
+* Fecha y hora de recogida: Fecha y hora a la que se está recogiendo el alimento, a rellenar por los voluntarios con la hora en que han recogido la comida
 
 ![Etiqueta donantes](https://user-images.githubusercontent.com/79017894/174248667-4795e23a-70f5-4907-af09-14a150d8565d.png)
 
-_Etiqueta entrada de alimentos_
+_Borrados etiqueta entrada de alimentos requiere cambios_
 
-Por tanto, al llegar los voluntarios al establecimiento los donantes tendrán listos y etiquetados los distintos tuppers de la donación con el nombre del alimento y las categorías que este contiene y que solo los productores conocen con certeza. Los voluntarios recogerán en la etiqueta la hora a la que se están llevando el tupper y entregarán los tuppers vacíos del día siguiente, al tiempo que consultan al donante si cuenta con etiquetas suficientes. En caso de que el donante se hubiera quedado sin etiquetas los carritos de los voluntarios contarán siempre con etiquetas genéricas para poder rellenar en el momento.
+Al llegar los voluntarios al establecimiento los donantes tendrán listos y etiquetados los distintos tuppers de la donación con el nombre del alimento y las categorías que este contiene y que solo los productores conocen con certeza. Los voluntarios recogerán en la etiqueta la hora a la que se están llevando el tupper y entregarán los tuppers vacíos del día siguiente, al tiempo que consultan al donante si cuenta con etiquetas suficientes. En caso de que el donante se hubiera quedado sin etiquetas los carritos de los voluntarios contarán siempre con etiquetas genéricas para poder rellenar en el momento.
 
 Ventajas del nuevo sistema:
-* Mayor consistencia de la información pues es rellenada por la misma persona que dona la comida, esta persona rota menos que nuestros voluntarios y conoce mejor el contenido de lo que se está donando.
+* Mayor consistencia de la información pues es rellenada por la misma persona que dona la comida, conoce mejor el contenido de lo que se está donando.
 * Agilización del trabajo, solo se debe rellenar a mano la hora de entrega de la comida
-* Formalización del contenido, se establece un criterio formal fidedigno para la identificación del contenido de los alimentos
+* Formalización del contenido, se establece un criterio formal fidedigno para la identificación del contenido de los alimentos.
 * Universalización del sistema, haciéndolo accesible a todos los tipos de voluntarios.
 
 Inconvenientes del nuevo sistema:
-* Desplazar la responsabilidad del etiquetado sobre los donantes, gestión del cambio con menor capacidad de interacción con ellos
+* Desplazar la responsabilidad del etiquetado sobre los donantes, gestión del cambio con menor capacidad de interacción con los responsables.
 * Aumento de la carga logística que permita tener siempre disponibilidad de etiquetas.
 * Mayor generación de residuos con la utilización de etiquetas desechables.
 
@@ -56,23 +58,48 @@ Este sistema tiene mejor ajuste para los grandes comedores que cuentan con equip
 
 Una vez estos tuppers son trasladados al local tienen que ser pesados en una báscula para determinar la cantidad exacta donada, para luego trasladar esta información junto con la de las etiquetas a la BBDD.
 
-Para registrar la entrada primero habremos de logarnos con un usuario y contraseña en un portal web. Tendrán usuario y contraseña solo los responsables de día, aunque debe estar contemplada la posibilidad de crear nuevos usuarios y contraseñas por el administrador de la cuenta. _(Esto como escenario ideal, en caso de complicarse mucho se puede tener un único usuario por núcleo o eliminar la necesidad de usuarios)_
+Para registrar la entrada primero habremos de logarnos con un usuario y contraseña correspondiente al núcleo de Refood en el que estemos trabajando en un portal web. Nada más logarse deberá registrarse el nombre de la persona responsable del día (Nombre, Apellido, DNI)
 
-Una vez dentro del portal una de las opciones deberá ser la de cargar entradas. El proceso de carga de entradas será por pantallas y tendrá prioridad el click sobre el uso del teclado. Una carga de un tupper sigue el siguiente flujo:
+> Para reflexionar: Sería necesario tener un registro de todos los voluntarios dentro del sistema con el nivel que les corresponde dentro de la organización (voluntario, responsable, gestor) de esta al registrar el nombre se contrastaría con respecto a la BBDD de voluntarios, o en lugar de introducir el nombre se selecciona al responsable de entre el listado de responsables.
 
-1. **Pantalla de donante:** Al seleccionar introducir entradas se abre la primera pantalla que es la de donante. En ella habrá un pequeño buscador y una matriz de botones que representará cada donante, los botones serán de un color distinto según la tipología del donante, al utilizar el buscador los botones que no contengan las números o letras buscados desaparecen del panel. Al hacer clic en uno de los botones se registra el donante y se pasa a la siguiente pantalla.
+Una vez dentro del portal habrá un menú con distintas acciones o pantallas. Una de las opciones deberá ser la acción "Cargar entradas". La carga de entradas debe hacerse de una manera secuencial, el proceso consistirá en introducir toda la información que hay en la etiqueta de la donación junto con el peso y el tipo de tupper en el que se encuentra.
 
-![Entradas donantes](https://user-images.githubusercontent.com/79017894/174117710-101b7add-97c4-4f2f-ba3f-a42708ef27eb.png)
-_Pantalla de selección de donante_
+1. **Introducir donante:** Pad númerico donde introducir el código de donante, una vez marcado, se pulsa botón de continuar/registrar y se comprueba que el donante registrado está en BBDD. Existirá un botón adicional para indicar donante puntual, al dar a este botón se le asigna un código genérico D000 y se solicita un nombre del donante que se adjunta a una tabla específica de la BBDD para donantes puntuales, junto con la fecha.
 
-![Entradas donantes búsqueda ](https://user-images.githubusercontent.com/79017894/174117739-c48ceda4-9b6f-4dd8-9767-4eead1e37b84.png)
-_Pantalla de selección de donante con búsqueda del término 1_
+2. **Introducir información sobre el tipo de alimento:** Se designa la tipología del producto donado a partir de una matriz de botones. Estas son las opciones que deben figurar según el tipo de donante:
+* Panadería
+  * Pan
+  * Bollería
+* Frutería
+  * Fruta y verdura 
+* Comedores/Bares
+  * Pan
+  * Bollería
+  * Comida preparada 
+* Donantes puntuales
+  * Pan
+  * Bollería
+  * Fruta y verdura
+  * Comida preparada
 
-2. **Pantalla de hora de recogida:** En esta pantalla se introduce la hora a la que se ha entregado a la comida y que figura en la etiqueta, a este dato se le incoporará fecha del día en que se está haciendo el registro. La interfaz para la selección de la hora será similar a la de un teléfono móvil, permitiendo la edición por teclado. La hora que figurará por defecto son las 19:30.
+3. **Introducir la descripción del alimento**: Esta pantalla toma distintas formas en función del tipo de alimento seleccionado en el apartado anterior. A continuación se describe la forma que adquiere esta pantalla en cada caso: 
 
-![Entradas hora](https://user-images.githubusercontent.com/79017894/174120987-e27762f8-9691-4383-86d4-43e12d3b5457.png)
-_Pantalla registro de fecha y hora de recogida_
+* Pan: En caso de haber seleccionado pan se pasa a la pantalla siguiente directamente.
+* Bollería: En caso de haber seleccionado bollería se describe el tipo de bollos. 
+* Fruta y verdura: En caso de haber seleccionado fruta y verdura. Aparece una matriz multiselección de frutas y verduras posibles.
+> El listado requiere ser elaborado, pero estará compuesto entorno a 30 o 40 variedades distintas de fruta y verdura. Me parece relevante indicar el tipo de verduras que estamos recogiendo para ayudar a los comerciantes a estimar mejor sus futuros abastecimientos.
+* Comida preparada: Hay un cajetín para introducir la descripción del alimento. Idealmente este cajetín contará con un predictor de nombres a partir de otras descripciones de alimentos, introducidas con anterioridad. Además de esto habrá una matriz multiselección con los atributos y alérgenos que figuran en la etiqueta.
 
-3. **Pantalla del alimento:** En esta pantalla se registra la descripción del alimento tal y como figura en la etiqueta, la tipología del producto (comida preparada, pan, bollería y dulces, productos envasados, fruta y verdura) y los atributos o características del alimento que son los que aparecen señalados en la etiqueta. El cajetín para la descripción de alimentos tendrá idealmente un predictor de nombres a partir de otras descripciones de alimentos, introducidas con anterioridad.
+4. **Introducir la cantidad:** En esta pantalla introducimos mediante pad númerico el peso del tupper, verduras o pan donado en kilogramos. A partir de la medida obtenida por voluntarios en el local. 
 
-4. **Pantalla de cantidad:** En esta pantalla introducimos el peso real del tupper donado, que los voluntarios pesan en el local. También se debe indicar el tupper standard en el que viene almacenado el alimento para restar el peso del envase a la cantidad total, así cómo mantener control del stock.
+Pasada esta pantalla, en el caso del pan, la bollería, la fruta y la verdura se pasaría a la pantalla de confirmación. Para el caso de la comida preparada existen dos pasos adicionales.
+
+5. **Introducir fechas y horas:** Para la comida elaborada se deben introducir de manera manual dos fechas:
+
+* Fecha y hora de elaboración: Partiendo por defecto en el día actual, la pantalla ofrece en un listado de botones escoger hasta 3 días previos a la fecha en la que se realiza el registro. Para indicar la hora esta se registra por medio de un pad númerico en formato 24:00. 
+
+* Fecha y hora de recogida: En el caso de la recogida, solo es necesario especificar la hora con/ pad numérico pues el programa pondrá por defecto la fecha del día en el que se está registrando la entrada.
+
+5. **Introducir el tipo de tupper:** Se marca mediante botones el tipo de tupper en el que estaba contenido el alimento. Este listado está elaborado a partir de la BBDD de modelos de tuppers standard del sistema. La selección del tupper implicará una consulta al peso del mismo en la BBDD que se restará automáticamente al peso marcado por la báscula. Así pues este dato servirá para modificar el cálculo de estocaje dentro y fuera del local.
+
+Tras introducir todos lo datos habrá una última pantalla resumen donde figuren todos los datos registrados y se podrá volver a la parte de registro en caso de error o se confirmará definitivamente el registro. Al confirmar toda esta información quedará grabada en el registro de entradas donde además de los datos aportados habrá que incluir un ID único, la fecha y hora del registro y la persona o responsable que lo ha asignado.
