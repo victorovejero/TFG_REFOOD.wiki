@@ -58,6 +58,20 @@ Este sistema tiene mejor ajuste para los grandes comedores que cuentan con equip
 
 Una vez estos tuppers son trasladados al local tienen que ser pesados en una báscula para determinar la cantidad exacta donada, para luego trasladar esta información junto con la de las etiquetas a la BBDD.
 
+## Trazabilidad de alimentos no cocinados
+
+Los alimentos no cocinados como el pan y las verduras presentan unas características muy distintas a la de los productos cocinados. Estás características son:
+
+* No se rompen las cadenas de frio. Estos productos son perecederos pero tienen un periodo de degradación mucho mayor que el los alimentos cocinados. Además su degradación no implica la aparición de cultivos bacterianos muy nocivos para la salud, siendo más habitual la fermentación y la aparición de mohos.
+* Diversidad. A diferencia de los alimentos elaborados en los que se suele donar mucho de un alimento concreto en el caso de la fruta y el pan la donación suele ser diversa en su definición más específica, es decir, se dona fruta y verdura, pero si entramos al detalle es una mezcla de calabacines, tomates, fresas, melón... Del mismo modo el pan, integral, chapata, pan cristal... En definitiva estos alimentos son operativamente complejos de tratar en su diversidad.
+* Compleja trazabilidad, extremo a extremo. Esta diversidad de productos hace difícil que a la hora de elaborar las bolsas de fruta y verdura a los distintos beneficiarios, se pueda afirmar con seguridad el donante al que pertenecía la fruta asignada. En la mayoría de casos es una mezcla de la fruta donada por todos ellos.
+
+Dadas estas características la trazabilidad de estos productos debe ir orientada a satisfacer el objetivo contable más que el sanitario. Es decir, saber con exactitud las cantidades ofrecidas por nuestros donantes y recibidas por los beneficiarios, para cuantificar el impacto y tomar mejores decisiones basadas en estos datos.
+
+Para ello se debe procurar, diferenciar correctamente la fruta o el pan recogido en cada donante durante las rutas y que en el local donde se registran las entradas pueda identificarse la fuente de cada fruta y pan donado. Para ello, se propone aportar a estos comercios cajas de excesos personalizadas donde ir depositando los alimentos que ya no van a comercializar y que sean los voluntarios los que pasen a recoger directamente estos cestos con el identificativo del local.
+
+## Registro de entradas
+
 Para registrar la entrada primero habremos de logarnos con un usuario y contraseña correspondiente al núcleo de Refood en el que estemos trabajando en un portal web. Nada más logarse deberá registrarse el nombre de la persona responsable del día (Nombre, Apellido, DNI)
 
 > Para reflexionar: Sería necesario tener un registro de todos los voluntarios dentro del sistema con el nivel que les corresponde dentro de la organización (voluntario, responsable, gestor) de esta al registrar el nombre se contrastaría con respecto a la BBDD de voluntarios, o en lugar de introducir el nombre se selecciona al responsable de entre el listado de responsables.
