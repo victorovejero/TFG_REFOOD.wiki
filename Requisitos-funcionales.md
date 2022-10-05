@@ -117,3 +117,18 @@ Pasada esta pantalla, en el caso del pan, la bollería, la fruta y la verdura se
 5. **Introducir el tipo de tupper:** Se marca mediante botones el tipo de tupper en el que estaba contenido el alimento. Este listado está elaborado a partir de la BBDD de modelos de tuppers standard del sistema. La selección del tupper implicará una consulta al peso del mismo en la BBDD que se restará automáticamente al peso marcado por la báscula. Así pues este dato servirá para modificar el cálculo de estocaje dentro y fuera del local.
 
 Tras introducir todos lo datos habrá una última pantalla resumen donde figuren todos los datos registrados y se podrá volver a la parte de registro en caso de error o se confirmará definitivamente el registro. Al confirmar toda esta información quedará grabada en el registro de entradas donde además de los datos aportados habrá que incluir un ID único, la fecha y hora del registro y la persona o responsable que lo ha asignado.
+
+# Descripción de la funcionalidad salidas de trazabilidad.
+
+El registro de la trazabilidad de las salidas se realiza en tres fases:
+
+* Fase 1: Registro de tuppers.
+* Fase 2: Asignación de tuppers.
+* Fase 3: Entrega de tuppers.
+
+La dinámica general a la hora de introducir las salidas es la siguiente:
+Dentor de la pantalla, habrá 2 secciones. En el lado izquierda ocupando u tercio de la pantalla estará la sección de bloques o tuppers recuadros que contienen la información esencial sobre un tupper, estos se pueden ir creando con un botón de registrar tupper en la parte inferior fa2se registro tupper. Una vez creados los tuppers de la lista se seleccionan y se asignan a los beneficiarios en la sección de asignación, esta es la sección que ocupa 2/3 del lado derecho de la pantalla. Aquí aparecen los beneficiarios ordenados en filas y columnas de acuerdo con la estructura de las estanterías en orden de lectura (izquierda a derecha y de arriba a abajo). Los tuppers ya asignados aparecerán justo debajo del beneficiario, estos tuppers o bloques ya asignados, podrán ser reseleccionados y reasginados según corresponda. El sistema también saltará alertas en caso de que la asignación tenga alguna incompatibilidad con la familia beneficiaria en términos de tolerancias alimenticias. Finalmente cuando la familia se presenta en el local, se pasa a la fase de entrega, donde se ofrece un resumen de lo entregado, así como del material que debe ser devuelto por la familia. Al confirmar la entrega la hora de salida y los tuppers asignados quedan finalmente registrados en la tabla correspondiente a salidas.
+
+## Fase 1: Registro de tuppers.
+
+Al pulsar el botón registrar nuevo tupper
